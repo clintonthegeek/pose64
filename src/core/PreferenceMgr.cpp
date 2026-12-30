@@ -357,6 +357,7 @@ template class Preference<string>;
 template class Preference<CloseActionType>;
 template class Preference<EmDevice>;
 template class Preference<EmErrorHandlingOption>;
+template class Preference<EmTransportDescriptor>;
 
 
 // ----------------------------------------------------------------------
